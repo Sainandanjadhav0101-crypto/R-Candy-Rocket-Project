@@ -1,0 +1,71 @@
+{
+  "_instructions": "Add original project photographs to Images/project, Images/prototype or Images/gallery, then add an entry here with kind 'photograph'. Never add AI-generated or stock images as photographs of the prototype. Conceptual diagrams must keep kind 'conceptual'.",
+  "items": [
+    {
+      "file": "diagrams/rocket-system-concept.svg",
+      "title": "Conceptual rocket system",
+      "caption": "Original conceptual illustration of the major subsystems of a generic small rocket: nose cone, instrument bay, recovery section, body tube, motor casing, solid propellant (schematic), De Laval nozzle and fins. Not to scale and not a drawing of the actual prototype.",
+      "alt": "Side-view diagram of a generic rocket with labelled nose cone, body tube, motor casing, propellant region, converging–diverging nozzle and fins, with an exhaust arrow to the left and a reaction-force arrow to the right.",
+      "category": "diagrams",
+      "kind": "conceptual",
+      "credit": "R-Candy Rocket Project team",
+      "width": 1200,
+      "height": 560
+    },
+    {
+      "file": "diagrams/de-laval-nozzle.svg",
+      "title": "De Laval nozzle — conceptual cross-section",
+      "caption": "Converging section, throat and diverging section with flow direction, Mach regimes and qualitative pressure and velocity trends for ideal, isentropic flow at design conditions. No dimensions are implied.",
+      "alt": "Cross-section of a converging–diverging nozzle with dashed streamlines, labels M less than 1, M equals 1 at the throat and M greater than 1, and two plots showing pressure decreasing and velocity increasing along the nozzle.",
+      "category": "diagrams",
+      "kind": "conceptual",
+      "credit": "R-Candy Rocket Project team",
+      "width": 1200,
+      "height": 940
+    },
+    {
+      "file": "diagrams/engineering-disciplines-map.svg",
+      "title": "Engineering disciplines map",
+      "caption": "The eight knowledge areas the project draws on, from thermodynamics and fluid mechanics to instrumentation, materials, and safety and ethics.",
+      "alt": "Hub-and-spoke diagram with Rocket Propulsion Project at the centre linked to thermodynamics, fluid mechanics, chemistry and combustion, mechanical design, materials science, instrumentation, physics and dynamics, and safety and ethics.",
+      "category": "diagrams",
+      "kind": "conceptual",
+      "credit": "R-Candy Rocket Project team",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "file": "diagrams/research-workflow.svg",
+      "title": "Research workflow",
+      "caption": "The fifteen-stage methodology used to organise the project, colour-coded by phase, with a mandatory safety review gate and a feedback loop from lessons learned to research.",
+      "alt": "Flow chart of fifteen numbered stages arranged in three rows, from problem identification to future work, with a safety review gate and a dashed feedback arrow.",
+      "category": "diagrams",
+      "kind": "conceptual",
+      "credit": "R-Candy Rocket Project team",
+      "width": 1200,
+      "height": 760
+    },
+    {
+      "file": "diagrams/project-timeline.svg",
+      "title": "Project timeline",
+      "caption": "Six project phases with the documentation status of each. Status labels reflect what is evidenced in this repository, not claims of experimental success.",
+      "alt": "Horizontal timeline with six phases: Foundation and Concept completed, Prototype record awaiting team confirmation, Measurement proposed with no data, Analysis pending data, Reflection documented.",
+      "category": "diagrams",
+      "kind": "conceptual",
+      "credit": "R-Candy Rocket Project team",
+      "width": 1200,
+      "height": 440
+    },
+    {
+      "file": "diagrams/scientific-method.svg",
+      "title": "Scientific methodology cycle",
+      "caption": "The iterative scientific method adopted by the team, including a safety and supervision gate before any practical observation.",
+      "alt": "Circular diagram of eight stages: question, background research, hypothesis, plan and risk review, supervised observation, data and uncertainty, conclusion and communicate, with a safety gate between planning and observation.",
+      "category": "diagrams",
+      "kind": "conceptual",
+      "credit": "R-Candy Rocket Project team",
+      "width": 1040,
+      "height": 860
+    }
+  ]
+}

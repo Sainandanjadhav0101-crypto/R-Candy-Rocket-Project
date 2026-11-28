@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you refer to this educational project, please cite it using the metadata below."
+title: "R-Candy Solid Propellant Rocket — Experimental Aerospace Engineering Project"
+abstract: >-
+  A student research project exploring rocket propulsion fundamentals, combustion
+  science, De Laval nozzle theory, instrumentation, measurement uncertainty and
+  responsible engineering. Educational research record; no experimental results
+  are reported.
+type: software
+authors:
+  - alias: Sainandanjadhav0101-crypto
+  - name: "R-Candy Rocket Project contributors"
+repository-code: "https://github.com/Sainandanjadhav0101-crypto/R-Candy-Rocket-Project"
+url: "https://r-candy-rocket-project.vercel.app"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-28
+keywords:
+  - rocket propulsion
+  - aerospace engineering education
+  - De Laval nozzle
+  - compressible flow
+  - combustion
+  - measurement uncertainty
+  - engineering safety

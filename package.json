@@ -1,0 +1,25 @@
+{
+  "name": "r-candy-rocket-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "R-Candy Solid Propellant Rocket - an educational aerospace engineering research portfolio (documentation + Next.js website).",
+  "homepage": "https://github.com/Sainandanjadhav0101-crypto/R-Candy-Rocket-Project",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sainandanjadhav0101-crypto/R-Candy-Rocket-Project.git"
+  },
+  "author": "Sainandanjadhav0101-crypto and R-Candy Rocket Project contributors",
+  "license": "MIT",
+  "scripts": {
+    "setup": "npm --prefix website install",
+    "dev": "npm --prefix website run dev",
+    "build": "npm --prefix website run build",
+    "start": "npm --prefix website run start",
+    "typecheck": "npm --prefix website run typecheck",
+    "check:docs": "node Code/documentation-tools/check-docs.mjs",
+    "verify": "npm run check:docs && npm run build"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

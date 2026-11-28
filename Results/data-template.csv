@@ -1,0 +1,1 @@
+record_id,date_iso,activity_type,item_or_quantity,description,instrument,instrument_id,calibration_reference,value,unit,standard_uncertainty,coverage_factor_k,environmental_conditions,observer,supervisor,supervisor_verified,evidence_reference,notes

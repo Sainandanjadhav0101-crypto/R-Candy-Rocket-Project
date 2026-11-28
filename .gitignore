@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+website/node_modules/
+
+# Next.js build output
+website/.next/
+website/out/
+website/next-env.d.ts
+*.tsbuildinfo
+
+# Assets copied from /Images and the documentation folders at build time
+# (single source of truth lives in the repository folders)
+website/public/images/
+website/public/repo/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/

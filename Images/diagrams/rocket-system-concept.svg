@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="title desc" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Conceptual rocket system</title>
+  <desc id="desc">Conceptual side view of a generic small rocket showing the nose cone, instrumentation bay, recovery section, body tube, motor casing with solid propellant, De Laval nozzle and fins. Exhaust flows to the left and the reaction force acts to the right. Not to scale and not a manufacturing drawing.</desc>
+  <defs>
+    <pattern id="gridSmall" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#38bdf8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridLarge" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#gridSmall)"/>
+      <path d="M100 0H0V100" fill="none" stroke="#38bdf8" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7dd3fc"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#6f819c"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#060d1a"/>
+  <rect width="1200" height="560" fill="url(#gridLarge)"/>
+  <rect x="0.5" y="0.5" width="1199" height="559" fill="none" stroke="#1b2e4c"/>
+  <text x="40" y="52" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3" fill="#38bdf8">FIGURE · SYSTEM CONCEPT</text>
+  <text x="40" y="82" font-size="24" font-weight="600" fill="#ffffff">Conceptual rocket system — major subsystems</text>
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#2a1d08"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="3"/>
+    </pattern>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3354"/>
+      <stop offset="0.5" stop-color="#13243f"/>
+      <stop offset="1" stop-color="#0c1a30"/>
+    </linearGradient>
+    <linearGradient id="plume" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="0.4" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- centreline -->
+  <line x1="60" y1="290" x2="1150" y2="290" stroke="#7dd3fc" stroke-opacity="0.35" stroke-dasharray="14 6 3 6"/>
+  <!-- exhaust plume (conceptual) -->
+  <path d="M262 260 C200 230 140 220 70 228 L70 352 C140 360 200 350 262 320 Z" fill="url(#plume)"/>
+  <!-- fins -->
+  <path d="M300 228 L360 228 L330 150 L268 150 Z" fill="#13243f" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M300 352 L360 352 L330 430 L268 430 Z" fill="#13243f" stroke="#38bdf8" stroke-width="1.5"/>
+  <!-- body tube -->
+  <rect x="290" y="228" width="690" height="124" rx="4" fill="url(#body)" stroke="#38bdf8" stroke-width="1.8"/>
+  <!-- nose cone -->
+  <path d="M980 228 C1060 232 1110 264 1140 290 C1110 316 1060 348 980 352 Z" fill="url(#body)" stroke="#38bdf8" stroke-width="1.8"/>
+  <!-- internal bulkheads -->
+  <line x1="700" y1="228" x2="700" y2="352" stroke="#7dd3fc" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+  <line x1="840" y1="228" x2="840" y2="352" stroke="#7dd3fc" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+  <!-- motor casing -->
+  <rect x="330" y="246" width="350" height="88" rx="6" fill="#0a1424" stroke="#fbbf24" stroke-width="1.6"/>
+  <rect x="346" y="258" width="318" height="64" rx="3" fill="url(#hatch)"/>
+  <!-- nozzle (conceptual converging-diverging) -->
+  <path d="M330 254 C312 254 306 278 296 278 C284 278 274 264 260 258 L260 322 C274 316 284 302 296 302 C306 302 312 326 330 326 Z" fill="#1d3354" stroke="#38bdf8" stroke-width="1.6"/>
+  <!-- section labels inside body -->
+  <text x="770" y="295" font-size="13" fill="#9fb0c8" text-anchor="middle">Recovery /</text>
+  <text x="770" y="312" font-size="13" fill="#9fb0c8" text-anchor="middle">payload section</text>
+  <text x="910" y="295" font-size="13" fill="#9fb0c8" text-anchor="middle">Instrument</text>
+  <text x="910" y="312" font-size="13" fill="#9fb0c8" text-anchor="middle">bay (concept)</text>
+  <!-- leader labels -->
+  <g font-size="14" fill="#e8eef8">
+    <line x1="1080" y1="260" x2="1080" y2="140" stroke="#6f819c"/>
+    <circle cx="1080" cy="260" r="3" fill="#7dd3fc"/>
+    <text x="1080" y="130" text-anchor="middle">Nose cone</text>
+    <text x="1080" y="112" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" fill="#38bdf8">01</text>
+
+    <line x1="505" y1="246" x2="505" y2="140" stroke="#6f819c"/>
+    <circle cx="505" cy="246" r="3" fill="#fbbf24"/>
+    <text x="505" y="130" text-anchor="middle">Motor casing (pressure vessel)</text>
+    <text x="505" y="112" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" fill="#38bdf8">02</text>
+
+    <line x1="505" y1="310" x2="505" y2="440" stroke="#6f819c"/>
+    <circle cx="505" cy="310" r="3" fill="#fbbf24"/>
+    <text x="505" y="460" text-anchor="middle">Solid propellant (shown schematically)</text>
+    <text x="505" y="478" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" fill="#38bdf8">03</text>
+
+    <line x1="296" y1="302" x2="200" y2="440" stroke="#6f819c"/>
+    <circle cx="296" cy="302" r="3" fill="#7dd3fc"/>
+    <text x="200" y="460" text-anchor="middle">De Laval nozzle</text>
+    <text x="200" y="478" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" fill="#38bdf8">04</text>
+
+    <line x1="300" y1="170" x2="200" y2="140" stroke="#6f819c"/>
+    <circle cx="300" cy="170" r="3" fill="#7dd3fc"/>
+    <text x="200" y="130" text-anchor="middle">Fins (stability)</text>
+    <text x="200" y="112" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" fill="#38bdf8">05</text>
+
+    <line x1="800" y1="352" x2="800" y2="440" stroke="#6f819c"/>
+    <circle cx="800" cy="352" r="3" fill="#7dd3fc"/>
+    <text x="800" y="460" text-anchor="middle">Body tube (airframe)</text>
+    <text x="800" y="478" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" fill="#38bdf8">06</text>
+  </g>
+  <!-- force and flow arrows -->
+  <line x1="240" y1="290" x2="90" y2="290" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
+  <text x="96" y="276" font-size="13" fill="#fbbf24">Exhaust momentum</text>
+  <line x1="880" y1="180" x2="1010" y2="180" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="878" y="168" font-size="13" fill="#7dd3fc">Reaction force (Newton's third law)</text>
+  <line x1="40" y1="514" x2="1160" y2="514" stroke="#1b2e4c"/>
+  <text x="40" y="540" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" fill="#6f819c">Conceptual illustration · not to scale · not a manufacturing drawing</text>
+  <text x="1160" y="540" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" fill="#6f819c" text-anchor="end">R-Candy Rocket Project · original diagram · CC BY 4.0</text>
+</svg>
