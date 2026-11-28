@@ -1,6 +1,8 @@
-<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="Images/diagrams/banner-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="Images/diagrams/banner.svg">
   <img src="Images/diagrams/banner.svg" alt="R-Candy Solid Propellant Rocket — Experimental Aerospace Engineering Project banner" width="100%">
-</p>
+</picture>
 
 <h1 align="center">R-Candy Solid Propellant Rocket — Experimental Aerospace Engineering Project</h1>
 
@@ -9,23 +11,71 @@
 </p>
 
 <p align="center">
-  <img alt="Project type: educational research" src="https://img.shields.io/badge/project-educational%20research-0c1a30?style=flat-square&labelColor=060d1a&color=38bdf8">
-  <img alt="Experimental data: not yet documented" src="https://img.shields.io/badge/experimental%20data-not%20yet%20documented-0c1a30?style=flat-square&labelColor=060d1a&color=6f819c">
-  <img alt="Safety: supervision required" src="https://img.shields.io/badge/safety-qualified%20supervision%20required-0c1a30?style=flat-square&labelColor=060d1a&color=fbbf24">
-  <img alt="Website: Next.js on Vercel" src="https://img.shields.io/badge/website-Next.js%20%C2%B7%20Vercel-0c1a30?style=flat-square&labelColor=060d1a&color=7dd3fc">
-  <img alt="License: MIT code, CC BY 4.0 docs" src="https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-0c1a30?style=flat-square&labelColor=060d1a&color=34d399">
+  <a href="https://r-candy-rocket-project.vercel.app"><img alt="Live website" src="https://img.shields.io/badge/live%20website-r--candy--rocket--project-38bdf8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0c1a30"></a>
+  <a href="#2-why-we-chose-this-project"><img alt="Read the report" src="https://img.shields.io/badge/read-research%20report-7dd3fc?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0c1a30"></a>
+  <a href="Safety/README.md"><img alt="Safety first" src="https://img.shields.io/badge/safety-read%20first-fbbf24?style=for-the-badge&logo=shield&logoColor=white&labelColor=0c1a30"></a>
 </p>
 
 <p align="center">
-  <a href="https://r-candy-rocket-project.vercel.app">Website</a> ·
-  <a href="docs/project-motivation.md">Motivation</a> ·
-  <a href="Nozzle-Design/README.md">Nozzle theory</a> ·
-  <a href="Safety/README.md">Safety</a> ·
-  <a href="Results/README.md">Results</a> ·
-  <a href="https://github.com/Sainandanjadhav0101-crypto">@Sainandanjadhav0101-crypto</a>
+  <img alt="Project type: educational research" src="https://img.shields.io/badge/project-educational%20research-38bdf8?style=flat-square&labelColor=0c1a30">
+  <img alt="Experimental data: not yet documented" src="https://img.shields.io/badge/experimental%20data-not%20yet%20documented-6f819c?style=flat-square&labelColor=0c1a30">
+  <img alt="Prototype photographs: 5" src="https://img.shields.io/badge/prototype%20photos-5-34d399?style=flat-square&labelColor=0c1a30">
+  <img alt="Original diagrams: 7" src="https://img.shields.io/badge/original%20diagrams-7-a78bfa?style=flat-square&labelColor=0c1a30">
+  <img alt="License: MIT code, CC BY 4.0 docs" src="https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-34d399?style=flat-square&labelColor=0c1a30">
+  <br>
+  <img alt="Next.js 15" src="https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind%20CSS-4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="Deployed on Vercel" src="https://img.shields.io/badge/deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="docs/project-motivation.md"><b>Motivation</b></a> ·
+  <a href="Chemistry/README.md"><b>Chemistry</b></a> ·
+  <a href="Nozzle-Design/README.md"><b>Nozzle theory</b></a> ·
+  <a href="Calculations/README.md"><b>Calculations</b></a> ·
+  <a href="Construction/README.md"><b>Methodology</b></a> ·
+  <a href="Safety/README.md"><b>Safety</b></a> ·
+  <a href="Results/README.md"><b>Results</b></a> ·
+  <a href="Images/README.md"><b>Gallery</b></a>
 </p>
 
 > **Safety and scope notice.** This repository is an educational research record. It does **not** contain, and will not accept, instructions for preparing propellants, assembling, igniting or testing rocket motors. Homemade rocket motors and propellants must not be manufactured, handled, or tested without proper authorization, qualified supervision, suitable facilities, and applicable safety controls. See [Safety/README.md](Safety/README.md).
+
+## At a glance
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="Images/prototype/airframe-on-launch-rod.jpg" alt="Project airframe standing on a vertical guide rod" width="100%"><br><sub><b>Airframe on guide rod</b></sub></td>
+    <td width="33%" align="center"><img src="Images/prototype/nose-cone-and-body-tube.jpg" alt="White conical nose cone fitted to the cardboard body tube" width="100%"><br><sub><b>Nose cone and body tube</b></sub></td>
+    <td width="33%" align="center"><img src="Images/prototype/nozzle-aft-end-view.jpg" alt="Aft end of the motor casing showing the nozzle opening" width="100%"><br><sub><b>Aft end and nozzle opening</b></sub></td>
+  </tr>
+</table>
+
+| | |
+| --- | --- |
+| **What** | A student study of a small solid-propellant rocket with a De Laval nozzle, treated as an integrated engineering system |
+| **Disciplines** | Thermodynamics · fluid mechanics · chemistry · mechanical design · materials · instrumentation · physics · safety & ethics |
+| **Evidence** | Literature review, 7 original conceptual diagrams, 5 original prototype photographs, safety and uncertainty frameworks |
+| **Results** | Experimental data not yet documented — no performance figures are claimed |
+| **Website** | Next.js · TypeScript · Tailwind CSS, statically exported and deployed on Vercel |
+
+<details>
+<summary><strong>Website preview</strong></summary>
+<br>
+
+<p align="center">
+  <img src="Images/project/website-home.jpg" alt="Screenshot of the project website home page with the headline Engineering the Science of Rocket Propulsion" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="Images/project/website-nozzle-design.jpg" alt="Screenshot of the Nozzle Design page" width="100%"></td>
+    <td width="50%"><img src="Images/project/website-gallery.jpg" alt="Screenshot of the Gallery page showing original prototype photographs" width="100%"></td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
@@ -359,6 +409,7 @@ R-Candy-Rocket-Project/
 ├── SECURITY.md               Security and hazardous-content reporting
 ├── package.json              Root scripts (delegate to /website)
 ├── vercel.json               Vercel build configuration (static export)
+├── .github/                  Issue forms and pull-request template with content-safety checklist
 ├── docs/                     Motivation, objectives, literature, methodology, limitations, lessons, future work
 ├── Chemistry/                Combustion theory, chemical energy, environmental considerations
 ├── Nozzle-Design/            De Laval theory, compressible flow, nozzle diagram (SVG)

@@ -1,0 +1,37 @@
+name: Documentation improvement
+description: Suggest a correction, clarification or better reference for the research documentation.
+title: "[Docs] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve this educational research record.
+        **Do not** include propellant formulations, preparation, assembly, ignition, test or optimisation details — such issues will be closed.
+  - type: input
+    id: location
+    attributes:
+      label: File or page
+      description: Repository path or website URL.
+      placeholder: Nozzle-Design/compressible-flow.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What should change?
+      description: Describe the error, unclear wording or missing reference.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Supporting reference
+      description: Textbook, NASA, university or standards source supporting the change.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Content-safety confirmation
+      options:
+        - label: My suggestion contains no preparation, assembly, ignition, test or performance-optimisation information.
+          required: true

@@ -25,11 +25,22 @@ This folder is the single source of truth for all images. At build time the webs
 
 Photographs were resized/re-encoded without metadata. Photographs depicting propellant preparation, construction steps or test events are not published.
 
+## Website screenshots
+
+| File | Description |
+| --- | --- |
+| [website-home.jpg](project/website-home.jpg) | Home page of the project website |
+| [website-nozzle-design.jpg](project/website-nozzle-design.jpg) | Nozzle Design page |
+| [website-gallery.jpg](project/website-gallery.jpg) | Gallery page |
+
+Screenshots are used in the repository README only; they are not shown in the website gallery.
+
 ## Conceptual diagrams
 
 | File | Description |
 | --- | --- |
-| [banner.svg](diagrams/banner.svg) | Repository and website banner |
+| [banner.svg](diagrams/banner.svg) | Repository and website banner (dark) |
+| [banner-light.svg](diagrams/banner-light.svg) | Repository banner for GitHub light mode |
 | [rocket-system-concept.svg](diagrams/rocket-system-concept.svg) | Conceptual rocket system |
 | [de-laval-nozzle.svg](diagrams/de-laval-nozzle.svg) | Conceptual De Laval nozzle with qualitative trends |
 | [research-workflow.svg](diagrams/research-workflow.svg) | Fifteen-stage research workflow |

@@ -75,6 +75,11 @@ export function MarkdownDocument({ source, sourcePath }: { source: string; sourc
             }
             return <Link href={resolved.href}>{children}</Link>;
           },
+          // The website is dark-only, so light-scheme <picture> sources from GitHub READMEs are dropped.
+          source: ({ srcSet, media }: { srcSet?: string; media?: string }) =>
+            media?.includes("light") ? null : (
+              <source srcSet={srcSet ? resolveImage(sourcePath, srcSet) : undefined} media={media} />
+            ),
           img: ({ src, alt, width, height }) => {
             const resolvedSrc = typeof src === "string" ? resolveImage(sourcePath, src) : "";
             return (

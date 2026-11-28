@@ -1,0 +1,24 @@
+name: Website issue
+description: Report a broken link, layout problem or accessibility issue on the project website.
+title: "[Website] "
+labels: ["website"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+      placeholder: https://r-candy-rocket-project.vercel.app/nozzle-design/
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What you expected and what you saw. Screenshots welcome.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Android phone, Chrome 131

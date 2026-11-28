@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" width="1600" height="480" role="img" aria-labelledby="title desc" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">R-Candy Solid Propellant Rocket — Experimental Aerospace Engineering Project</title>
+  <desc id="desc">Project banner with the project title, subtitle and a stylised converging–diverging nozzle contour with flow lines on a technical grid background.</desc>
+  <defs>
+    <pattern id="gridSmall" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#0369a1" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridLarge" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#gridSmall)"/>
+      <path d="M100 0H0V100" fill="none" stroke="#0369a1" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7dd3fc"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#6f819c"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="480" fill="#f6f9fc"/>
+  <rect width="1600" height="480" fill="url(#gridLarge)"/>
+  <rect x="0.5" y="0.5" width="1599" height="479" fill="none" stroke="#d0dbe8"/>
+  <defs>
+    <radialGradient id="glow" cx="0.75" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6f9fc" stop-opacity="0.96"/>
+      <stop offset="0.55" stop-color="#f6f9fc" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#f6f9fc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="480" fill="url(#glow)"/>
+  <g transform="translate(930 52) scale(0.93)">
+    <path d="M0 120 L150 120 C230 120 260 200 320 200 C440 200 560 140 690 110" fill="none" stroke="#0284c7" stroke-width="3"/>
+    <path d="M0 280 L150 280 C230 280 260 200 320 200" fill="none" stroke="#38bdf8" stroke-width="0"/>
+    <path d="M0 280 L150 280 C230 280 260 240 320 240 C440 240 560 300 690 330" fill="none" stroke="#0284c7" stroke-width="3"/>
+    <path d="M0 120 L150 120 C230 120 260 200 320 200 C440 200 560 140 690 110 L690 96 C560 126 440 186 320 186 C262 186 232 106 150 106 L0 106 Z" fill="#dbe7f3" opacity="0.95"/>
+    <path d="M0 280 L150 280 C230 280 260 240 320 240 C440 240 560 300 690 330 L690 344 C560 314 440 254 320 254 C262 254 232 294 150 294 L0 294 Z" fill="#dbe7f3" opacity="0.95"/>
+    <g fill="none" stroke="#0284c7" stroke-width="1.4" stroke-opacity="0.6" stroke-dasharray="10 8">
+      <path d="M10 150 L150 150 C230 150 260 210 320 210 C440 210 560 175 680 160"/>
+      <path d="M10 200 L150 200 C230 200 260 220 320 220 C440 220 560 220 680 220"/>
+      <path d="M10 250 L150 250 C230 250 260 230 320 230 C440 230 560 265 680 280"/>
+    </g>
+    <line x1="-20" y1="220" x2="720" y2="220" stroke="#0284c7" stroke-opacity="0.3" stroke-dasharray="16 6 3 6"/>
+    <text x="320" y="390" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#b45309" text-anchor="middle">THROAT · M = 1</text>
+    <text x="80" y="390" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#475569" text-anchor="middle">M &lt; 1</text>
+    <text x="600" y="390" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#475569" text-anchor="middle">M &gt; 1</text>
+  </g>
+  <rect width="1600" height="480" fill="url(#fade)"/>
+  <text x="80" y="120" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="16" letter-spacing="4" fill="#0369a1">STUDENT AEROSPACE RESEARCH PROJECT</text>
+  <text x="80" y="190" font-size="54" font-weight="700" fill="#0b1b33">R-Candy Solid Propellant Rocket</text>
+  <text x="80" y="250" font-size="34" font-weight="400" fill="#1e3a5f">Experimental Aerospace Engineering Project</text>
+  <text x="80" y="310" font-size="19" fill="#475569">Propulsion fundamentals · Combustion science · De Laval nozzle theory</text>
+  <text x="80" y="340" font-size="19" fill="#475569">Instrumentation · Measurement uncertainty · Responsible engineering</text>
+  <line x1="80" y1="378" x2="200" y2="378" stroke="#0284c7" stroke-width="3"/>
+  <text x="80" y="420" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#64748b">Educational research record · not a build guide · github.com/Sainandanjadhav0101-crypto</text>
+</svg>
