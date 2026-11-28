@@ -1,0 +1,9 @@
+node_modules
+website/node_modules
+website/.next
+website/out
+website/public/images
+website/public/repo
+website/next-env.d.ts
+.vercel
+.git
