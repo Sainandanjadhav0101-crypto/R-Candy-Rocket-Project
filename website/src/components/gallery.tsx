@@ -134,7 +134,7 @@ export function Gallery({
                     height={item.height ?? 900}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-contain px-3 pb-3 pt-12 transition-transform duration-500 group-hover:scale-[1.03]"
+                    className={`h-full w-full transition-transform duration-500 group-hover:scale-[1.03] ${item.kind === "photograph" ? "object-cover" : "object-contain px-3 pb-3 pt-12"}`}
                   />
                   <span className="absolute left-3 top-3">
                     <KindBadge kind={item.kind} />

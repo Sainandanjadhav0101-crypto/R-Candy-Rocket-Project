@@ -20,7 +20,7 @@ The project combines an engineering design process with the scientific method. E
 | 4 | Engineering requirements | Requirements list | [research-objectives.md](research-objectives.md) | Completed |
 | 5 | CAD and conceptual design | Conceptual diagrams | [Images/diagrams](../Images/diagrams) | Completed |
 | 6 | Component selection | Component record | [prototype-documentation.md](../Construction/prototype-documentation.md) | Team to confirm |
-| 7 | Prototype development | Prototype record | [prototype-documentation.md](../Construction/prototype-documentation.md) | Team to confirm |
+| 7 | Prototype development | Prototype record | [Images/prototype](../Images/prototype) | Completed (photographic record) |
 | 8 | Inspection | Inspection record | [inspection-record.md](../Construction/inspection-record.md) | Team to confirm |
 | 9 | Instrumentation planning | Measurement concept | [measurement-uncertainty.md](../Calculations/measurement-uncertainty.md) | Proposed |
 | 10 | Data collection | Dataset | [data-template.csv](../Results/data-template.csv) | Experimental data not yet documented |

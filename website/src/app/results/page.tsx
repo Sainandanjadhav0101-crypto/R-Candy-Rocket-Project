@@ -76,6 +76,7 @@ export default function ResultsPage() {
               ["Safety, risk-assessment and ethics framework", "Safety/", <StatusBadge key="3" status="completed" />],
               ["Measurement-uncertainty framework and data template", "Calculations/, Results/data-template.csv", <StatusBadge key="4" status="completed" />],
               ["Public research portfolio website and documentation", "website/, README.md", <StatusBadge key="5" status="completed" />],
+              ["Original photographs of the physical prototype", "Images/prototype/", <StatusBadge key="p" status="completed" />],
               ["Historical prototype record (components, recorded dimensions)", "Construction/prototype-documentation.md", <StatusBadge key="6" status="confirm" />],
               ["Experimental measurements", "—", <StatusBadge key="7" status="no-data" />],
             ]}

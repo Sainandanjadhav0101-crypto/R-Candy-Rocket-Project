@@ -14,7 +14,7 @@
 | 4 | Engineering requirements | Documentation, integrity and safety requirements | Completed |
 | 5 | CAD and conceptual design | Original conceptual diagrams (not manufacturing drawings) | Completed |
 | 6 | Component selection | Record of components named in team records | Team to confirm |
-| 7 | Prototype development | Record of prototype work, supervision and dates | Team to confirm |
+| 7 | Prototype development | Photographic record of the physical prototype; supervision and dates to be added | Completed (photographs) |
 | 8 | Inspection | Visual and dimensional inspection record | Team to confirm |
 | 9 | Instrumentation planning | Measurement concept for supervised future work | Proposed |
 | 10 | Data collection | Structured data capture | Experimental data not yet documented |

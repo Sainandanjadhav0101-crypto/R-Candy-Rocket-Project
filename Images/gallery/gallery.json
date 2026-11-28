@@ -2,6 +2,61 @@
   "_instructions": "Add original project photographs to Images/project, Images/prototype or Images/gallery, then add an entry here with kind 'photograph'. Never add AI-generated or stock images as photographs of the prototype. Conceptual diagrams must keep kind 'conceptual'.",
   "items": [
     {
+      "file": "prototype/airframe-on-launch-rod.jpg",
+      "title": "Airframe on launch rod",
+      "caption": "Original photograph of the project airframe: a spiral-wound cardboard body tube mounted on a vertical guide rod, with a foam strip at the base.",
+      "alt": "Photograph of a brown cardboard rocket body tube standing vertically on a thin white guide rod, wrapped in clear plastic near the top, resting on a pink foam strip on a concrete floor next to a brown sofa.",
+      "category": "prototype",
+      "kind": "photograph",
+      "credit": "Photo: R-Candy project team",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "prototype/nose-cone-and-body-tube.jpg",
+      "title": "Nose cone and body tube",
+      "caption": "Original photograph of the white conical nose cone fitted to the top of the cardboard body tube. A vehicle registration plate in the background has been blurred for privacy.",
+      "alt": "Photograph of a white conical nose cone seated on top of a brown cardboard tube, with a workshop and a parked white vehicle blurred in the background.",
+      "category": "prototype",
+      "kind": "photograph",
+      "credit": "Photo: R-Candy project team",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "prototype/nozzle-aft-end-view.jpg",
+      "title": "Aft end and nozzle opening",
+      "caption": "Original photograph of the aft end of the motor casing, showing the white aft closure and the central nozzle opening. Recorded dimensions are not published.",
+      "alt": "Close-up photograph of the circular end of a cardboard tube held in a hand, filled with a white material that has a smaller circular opening at its centre.",
+      "category": "prototype",
+      "kind": "photograph",
+      "credit": "Photo: R-Candy project team",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "prototype/airframe-top-view-on-stand.jpg",
+      "title": "Airframe on stand — top view",
+      "caption": "Original photograph looking down the length of the airframe on its guide rod and foam base.",
+      "alt": "Photograph taken from above looking down a cardboard tube toward its open end, with a pink foam strip on the floor and a sofa with a backpack beside it.",
+      "category": "prototype",
+      "kind": "photograph",
+      "credit": "Photo: R-Candy project team",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "prototype/motor-aft-interior-view.jpg",
+      "title": "Aft interior view (out of focus)",
+      "caption": "Original photograph looking into the aft end of the casing, showing the nozzle region. The image is out of focus and is included as a record only.",
+      "alt": "Blurred photograph looking into the open end of a white tube, with a darker cylindrical insert with a small central hole visible inside.",
+      "category": "prototype",
+      "kind": "photograph",
+      "credit": "Photo: R-Candy project team",
+      "width": 1600,
+      "height": 1200
+    },
+    {
       "file": "diagrams/rocket-system-concept.svg",
       "title": "Conceptual rocket system",
       "caption": "Original conceptual illustration of the major subsystems of a generic small rocket: nose cone, instrument bay, recovery section, body tube, motor casing, solid propellant (schematic), De Laval nozzle and fins. Not to scale and not a drawing of the actual prototype.",

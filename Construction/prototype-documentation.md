@@ -21,8 +21,8 @@ This document records *what* the team has documented about its prototype. It del
 | Component | Description in records | Verification status |
 | --- | --- | --- |
 | Propellant | Solid propellant recorded as "R-Candy 65:35"; potassium nitrate and sucrose named as constituents | Team to confirm |
-| Motor casing | Cylindrical motor casing | Team to confirm |
-| Nozzle | De Laval (converging–diverging) nozzle | Team to confirm |
+| Motor casing | Cylindrical motor casing; photographed with aft closure and nozzle opening | Photographed |
+| Nozzle | De Laval (converging–diverging) nozzle; nozzle opening visible in aft-end photograph | Photographed (geometry not verified) |
 
 ## 3. Recorded dimensions
 
@@ -43,7 +43,15 @@ Motor and nozzle dimensions have been recorded by the project team in its own re
 
 ## 5. Photographs
 
-Original photographs, when uploaded, are listed in [Images/README.md](../Images/README.md) and shown in the website gallery. No generated images are used to depict the prototype.
+| Photograph | What it shows |
+| --- | --- |
+| ![Airframe on launch rod](../Images/prototype/airframe-on-launch-rod.jpg) | Cardboard body tube on a vertical guide rod with foam base |
+| ![Nose cone and body tube](../Images/prototype/nose-cone-and-body-tube.jpg) | White conical nose cone fitted to the body tube (background number plate blurred) |
+| ![Aft end and nozzle opening](../Images/prototype/nozzle-aft-end-view.jpg) | Aft closure with central nozzle opening |
+| ![Airframe top view](../Images/prototype/airframe-top-view-on-stand.jpg) | Airframe on its stand, viewed from above |
+| ![Aft interior view](../Images/prototype/motor-aft-interior-view.jpg) | Out-of-focus view into the aft end (record only) |
+
+These are original photographs by the project team. They document appearance only. Photographs of propellant preparation or construction steps are not published, in line with the repository's content-safety rules.
 
 ## 6. Change log
 

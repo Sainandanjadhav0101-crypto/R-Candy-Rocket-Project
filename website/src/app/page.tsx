@@ -104,6 +104,7 @@ const statusRows = [
   { item: "Motivation, objectives and literature review", status: "completed" as const },
   { item: "Conceptual system and nozzle diagrams", status: "completed" as const },
   { item: "Safety, ethics and risk-assessment framework", status: "completed" as const },
+  { item: "Original prototype photographs", status: "completed" as const },
   { item: "Prototype records (components and recorded dimensions)", status: "confirm" as const },
   { item: "Inspection record", status: "confirm" as const },
   { item: "Instrumentation plan for supervised future work", status: "proposed" as const },
@@ -380,8 +381,8 @@ export default function HomePage() {
                 Project image gallery
               </h2>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
-                Original photographs will be added by the project team. Until then, the gallery shows clearly labelled
-                conceptual illustrations — never generated images of the prototype.
+                Original photographs of the prototype taken by the project team, alongside clearly labelled conceptual
+                illustrations. No generated images are used to represent the prototype.
               </p>
             </div>
             <Link href="/gallery/" className="inline-flex items-center gap-2 text-sm font-semibold text-accent-soft hover:text-white">

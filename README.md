@@ -115,7 +115,7 @@ To understand, document and communicate the scientific and engineering principle
 | O1 | Study the physical principles of rocket propulsion: Newton's laws, momentum conservation, energy conversion. | Completed (documentation) |
 | O2 | Understand solid-propellant combustion at a conceptual level, including products and hazards. | Completed (documentation) |
 | O3 | Explain the De Laval nozzle using compressible-flow theory. | Completed (documentation) |
-| O4 | Document historical prototype records honestly. | Team to confirm |
+| O4 | Document historical prototype records honestly. | Photographs published; records to confirm |
 | O5 | Develop an instrumentation and uncertainty framework for future supervised work. | Proposed / framework documented |
 | O6 | Build a safety, risk-assessment and ethics framework for all stages. | Completed (documentation) |
 | O7 | Publish an open, referenced research portfolio. | Completed |
@@ -225,7 +225,7 @@ The project follows a fifteen-stage methodology: problem identification → rese
 | 4 | Engineering requirements | Completed |
 | 5 | CAD and conceptual design (conceptual diagrams) | Completed |
 | 6 | Component selection | Team to confirm |
-| 7 | Prototype development | Team to confirm |
+| 7 | Prototype development (photographic record) | Completed |
 | 8 | Inspection | Team to confirm |
 | 9 | Instrumentation planning | Proposed |
 | 10 | Data collection | Experimental data not yet documented |
@@ -249,7 +249,15 @@ The historical prototype record is kept in [Construction/prototype-documentation
 
 ## 16. Project photographs
 
-Original photographs will be uploaded by the project owner to [Images/project](Images/project), [Images/prototype](Images/prototype) and [Images/gallery](Images/gallery). Until then, only clearly labelled **conceptual illustrations** are shown. No generated or stock images are ever used to represent the actual prototype. See [Images/README.md](Images/README.md).
+<p align="center">
+  <img src="Images/prototype/airframe-on-launch-rod.jpg" alt="Project airframe standing on a vertical guide rod" width="31%">
+  <img src="Images/prototype/nose-cone-and-body-tube.jpg" alt="White conical nose cone fitted to the cardboard body tube" width="31%">
+  <img src="Images/prototype/nozzle-aft-end-view.jpg" alt="Aft end of the motor casing showing the nozzle opening" width="31%">
+</p>
+
+*Original photographs by the project team: airframe on its guide rod, nose cone and body tube, and the aft end with the nozzle opening. A vehicle number plate has been blurred for privacy.*
+
+All photographs are listed in [Images/README.md](Images/README.md) and shown on the website gallery. Photographs of propellant preparation or motor construction steps are deliberately not published.
 
 ## 17. Results and observations
 

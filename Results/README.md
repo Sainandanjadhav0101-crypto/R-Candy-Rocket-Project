@@ -23,12 +23,13 @@
 | Safety, risk and ethics framework | [Safety](../Safety/README.md) | Completed |
 | Measurement-uncertainty framework and data template | [Calculations/measurement-uncertainty.md](../Calculations/measurement-uncertainty.md) | Completed |
 | Research portfolio website and documentation | [website](../website) | Completed |
+| Original prototype photographs | [Images/prototype](../Images/prototype) | Completed |
 | Historical prototype record | [Construction/prototype-documentation.md](../Construction/prototype-documentation.md) | Team to confirm |
 | Experimental measurements | — | Experimental data not yet documented |
 
 ## 2. Photographs
 
-Original photographs will be added by the project team ([Images/README.md](../Images/README.md)). None are published yet.
+Five original photographs of the physical prototype are published in [Images/prototype](../Images/prototype) and listed in [Images/README.md](../Images/README.md). They record the airframe, nose cone and aft end; they are not evidence of performance.
 
 ## 3. What we learned
 

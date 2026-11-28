@@ -8,7 +8,7 @@ A credible research report states its limitations plainly. The following limit w
 
 - **No verified experimental data.** Experimental data not yet documented. All conclusions are conceptual.
 - **Historical records.** Component descriptions and recorded dimensions come from the team's records and have not been independently verified.
-- **No photographs yet published.** The gallery currently contains conceptual illustrations only.
+- **Limited photographic record.** Five original photographs of the prototype are published; they document appearance only and carry no dimensional or performance information.
 
 ## 2. Theoretical limitations
 

@@ -31,8 +31,11 @@ export default function GalleryPage() {
         <div className="mb-8 grid gap-4 lg:grid-cols-2">
           <Callout variant={photoCount > 0 ? "info" : "pending"} title={photoCount > 0 ? `${photoCount} original photograph(s)` : "Original photographs not yet uploaded"}>
             <p>
-              The project owner will upload original photographs. No AI-generated or stock images are used to depict the
-              actual prototype. Select any image to enlarge it; use the arrow keys to browse and Escape to close.
+              {photoCount > 0
+                ? "Photographs are original images taken by the project team; metadata has been removed and a background number plate blurred."
+                : "The project owner will upload original photographs."}{" "}
+              No AI-generated or stock images are used to depict the actual prototype. Select any image to enlarge it; use
+              the arrow keys to browse and Escape to close.
             </p>
           </Callout>
           <Callout variant="record" title="Adding photographs">

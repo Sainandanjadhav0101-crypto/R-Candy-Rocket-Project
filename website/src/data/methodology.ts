@@ -77,9 +77,9 @@ export const stages: Stage[] = [
     id: 7,
     title: "Prototype development",
     phase: "Prototype record",
-    status: "confirm",
+    status: "completed",
     summary:
-      "The team has recorded motor and nozzle dimensions. The extent of prototype work, and who supervised it, must be confirmed and documented by the team.",
+      "A physical prototype exists and is documented with original photographs: cardboard body tube, conical nose cone, aft closure with nozzle opening and a guide-rod stand. Supervision records are still to be documented by the team.",
     evidence: "Construction/prototype-documentation.md",
   },
   {

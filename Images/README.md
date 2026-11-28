@@ -8,10 +8,22 @@ This folder is the single source of truth for all images. At build time the webs
 
 | Folder | Contents |
 | --- | --- |
-| [project](project) | Original photographs of project activities, team and documentation (to be uploaded) |
-| [prototype](prototype) | Original photographs of the prototype (to be uploaded) |
+| [project](project) | Original photographs of project activities, team and documentation |
+| [prototype](prototype) | Original photographs of the prototype |
 | [diagrams](diagrams) | Original conceptual SVG diagrams (CC BY 4.0) |
 | [gallery](gallery) | Additional photographs and the gallery manifest `gallery.json` |
+
+## Original photographs
+
+| File | Description |
+| --- | --- |
+| [airframe-on-launch-rod.jpg](prototype/airframe-on-launch-rod.jpg) | Airframe on vertical guide rod |
+| [nose-cone-and-body-tube.jpg](prototype/nose-cone-and-body-tube.jpg) | Nose cone fitted to body tube (number plate blurred) |
+| [nozzle-aft-end-view.jpg](prototype/nozzle-aft-end-view.jpg) | Aft closure and nozzle opening |
+| [airframe-top-view-on-stand.jpg](prototype/airframe-top-view-on-stand.jpg) | Airframe on stand, top view |
+| [motor-aft-interior-view.jpg](prototype/motor-aft-interior-view.jpg) | Aft interior view (out of focus) |
+
+Photographs were resized/re-encoded without metadata. Photographs depicting propellant preparation, construction steps or test events are not published.
 
 ## Conceptual diagrams
 
